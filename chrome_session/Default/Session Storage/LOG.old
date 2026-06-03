@@ -1,0 +1,30 @@
+2026/02/18-23:51:27.450 1be4 Reusing MANIFEST D:\RedditStealth\chrome_session\Default\Session Storage/MANIFEST-000001
+2026/02/18-23:51:27.458 1be4 Recovering log #10
+2026/02/18-23:51:27.467 1be4 Reusing old log D:\RedditStealth\chrome_session\Default\Session Storage/000010.log 
+2026/02/19-00:03:56.575 2954 Level-0 table #15: started
+2026/02/19-00:03:56.581 2954 Level-0 table #15: 40707 bytes OK
+2026/02/19-00:03:56.584 2954 Delete type=0 #10
+2026/02/19-00:15:51.945 2954 Level-0 table #17: started
+2026/02/19-00:15:51.951 2954 Level-0 table #17: 39398 bytes OK
+2026/02/19-00:15:51.953 2954 Delete type=0 #14
+2026/02/19-00:20:59.449 2954 Level-0 table #19: started
+2026/02/19-00:20:59.461 2954 Level-0 table #19: 35503 bytes OK
+2026/02/19-00:20:59.466 2954 Delete type=0 #16
+2026/02/19-00:28:58.783 2954 Level-0 table #21: started
+2026/02/19-00:28:58.797 2954 Level-0 table #21: 42476 bytes OK
+2026/02/19-00:28:58.801 2954 Delete type=0 #18
+2026/02/19-00:28:58.803 2954 Compacting 4@0 + 1@1 files
+2026/02/19-00:28:58.818 2954 Generated table #22@0: 8 keys, 6744 bytes
+2026/02/19-00:28:58.818 2954 Compacted 4@0 + 1@1 files => 6744 bytes
+2026/02/19-00:28:58.820 2954 compacted to: files[ 0 1 0 0 0 0 0 ]
+2026/02/19-00:28:58.822 2954 Delete type=2 #12
+2026/02/19-00:28:58.823 2954 Delete type=2 #15
+2026/02/19-00:28:58.823 2954 Delete type=2 #17
+2026/02/19-00:28:58.823 2954 Delete type=2 #19
+2026/02/19-00:28:58.823 2954 Delete type=2 #21
+2026/02/19-00:33:27.620 2954 Level-0 table #24: started
+2026/02/19-00:33:27.625 2954 Level-0 table #24: 40181 bytes OK
+2026/02/19-00:33:27.627 2954 Delete type=0 #20
+2026/02/19-00:38:28.617 1be4 Level-0 table #26: started
+2026/02/19-00:38:28.622 1be4 Level-0 table #26: 45143 bytes OK
+2026/02/19-00:38:28.623 1be4 Delete type=0 #23

@@ -1,0 +1,6 @@
+2026/02/18-23:51:27.369 1be4 Reusing MANIFEST D:\RedditStealth\chrome_session\Default\Local Storage\leveldb/MANIFEST-000001
+2026/02/18-23:51:27.397 1be4 Recovering log #4
+2026/02/18-23:51:27.410 1be4 Reusing old log D:\RedditStealth\chrome_session\Default\Local Storage\leveldb/000004.log 
+2026/02/18-23:59:19.407 2954 Level-0 table #7: started
+2026/02/18-23:59:19.412 2954 Level-0 table #7: 18757 bytes OK
+2026/02/18-23:59:19.415 2954 Delete type=0 #4
